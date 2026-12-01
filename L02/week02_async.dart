@@ -55,7 +55,7 @@ Future<List<String>> fetchProductNames() async {
 //   โหลดสำเร็จ: 3 รายการ
 //   โหลดไม่สำเร็จ: Exception: เครือข่ายขัดข้อง
 //
-// ติดเกิน 5 นาที: เปิด L02/README.md หัวข้อ 6 ใช้ prompt ข้อ 5 ถาม AI ให้อธิบาย (ห้ามขอโค้ดทั้งข้อ)
+// ติดเกิน 5 นาที: เปิด L02/README.md หัวข้อ 6 ใช้ prompt ข้อ 5 ถาม AI ให้อธิบาย (ห้ามขอโค้ดทั้งข้อ)1
 // ------------------------------------------------------------
 Future<String> safeFetch({required bool shouldFail}) async {
   
