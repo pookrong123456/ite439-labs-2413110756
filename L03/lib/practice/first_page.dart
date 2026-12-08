@@ -12,7 +12,52 @@ class FirstPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Text('สวัสดี Flutter'),
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Center(
+              child: Container(
+              width: 80,
+              height: 80,
+              color: Colors.teal,
+              padding: const EdgeInsets.all(16),
+              //margin: const EdgeInsets.all(24),
+              child: const Text('MR'),
+             ),
+            ),
+            const SizedBox(height: 16),
+            const Text('Gun',textAlign: TextAlign.center,),
+            const Text('ITE-439 Sec2',textAlign: TextAlign.center,),
+            Container(
+              width: 300,
+              color: Colors.black12,
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceAround,
+                children: [
+                  Container(width: 60, height: 60, color: Colors.teal),
+                  Container(width: 60, height: 60, color: Colors.orange),
+                  Container(width: 60, height: 60, color: Colors.green),
+                ],
+              ),
+            ),
+            const SizedBox(height: 16),
+            Row(
+              children: [
+                const Icon(Icons.meeting_room, size: 32),
+                const SizedBox(width: 12),
+                Expanded(child: Text(
+                  'ชื่อห้องที่ยาวมากๆ ' * 4,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                )),
+                const Text('ว่าง'),
+              ],
+            ),
+          ],
+        ),
+      ),
     );
   }
 }
