@@ -12,6 +12,7 @@ class OrDivider extends StatelessWidget {
     return Row(
       children: [
         const Expanded(child: Divider()),
+        
         Padding(
           padding: EdgeInsets.symmetric(horizontal: 12),
           child: Text(text, style: AppText.small),

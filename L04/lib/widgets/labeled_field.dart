@@ -14,7 +14,8 @@ class LabeledField extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(label, style: AppText.label),
+        Text(label,
+         style: AppText.label),
         const SizedBox(height: 8),
         child,
       ],

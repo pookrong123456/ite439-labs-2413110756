@@ -110,6 +110,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 children: [
                   Checkbox(
                     value: _remember,
+                  
                     onChanged: (v) {
                       setState(() {
                         _remember = v ?? false;
